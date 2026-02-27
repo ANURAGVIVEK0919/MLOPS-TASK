@@ -54,6 +54,35 @@ docker build -t mlops-task .
 
 # Step 2: Run container
 docker run --rm mlops-task
+## 5b. Advanced: Persisting Output Files Locally
+
+By default, Docker containers are ephemeral — any files 
+written inside the container are lost when the container 
+exits. This is standard Docker behavior.
+
+However, I identified that during development and debugging 
+it is useful to inspect the actual metrics.json and run.log 
+files produced by the pipeline. To solve this without 
+modifying the pipeline code or the evaluation command, 
+I leveraged Docker volume mounting — a Docker feature that 
+maps a local folder directly into the container filesystem.
+
+This means when the pipeline writes metrics.json and run.log 
+inside the container, they appear instantly on the local machine.
+```bash
+# Standard evaluation command (no local file output)
+docker run --rm mlops-task
+
+# Advanced: persist output files to local machine
+docker run --rm -v D:\mlops-task:/app mlops-task
+```
+
+After running the volume mount command:
+- metrics.json will be updated on your local machine
+- run.log will be updated on your local machine
+- Terminal output remains identical to standard command
+
+
 ```
 
 ## 6. Configuration
