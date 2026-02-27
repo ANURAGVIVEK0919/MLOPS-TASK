@@ -1,0 +1,22 @@
+2026-02-27 14:50:02,377 - INFO - Job started
+2026-02-27 14:50:02,377 - INFO - Config file found: config.yaml
+2026-02-27 14:50:02,381 - INFO - Config loaded successfully
+2026-02-27 14:50:02,381 - INFO - Config validated: seed=42, window=5, version=v1
+2026-02-27 14:50:02,381 - INFO - Random seed set: 42
+2026-02-27 14:50:02,381 - INFO - Input file found: data.csv
+2026-02-27 14:50:02,396 - INFO - Dataset loaded: 10000 rows
+2026-02-27 14:50:02,396 - INFO - DataFrame is not empty
+2026-02-27 14:50:02,399 - INFO - Column 'close' validated
+2026-02-27 14:50:02,399 - INFO - Computing rolling mean with window=5
+2026-02-27 14:50:02,401 - INFO - Rolling mean computed. First 4 rows are NaN
+2026-02-27 14:50:02,405 - INFO - Excluded 4 NaN rows from signal computation
+2026-02-27 14:50:02,405 - INFO - 9996 rows available for signal computation
+2026-02-27 14:50:02,405 - INFO - Generating binary signal
+2026-02-27 14:50:02,406 - INFO - Signal generated: 4989 rows with signal=1, 5007 rows with signal=0
+2026-02-27 14:50:02,406 - INFO - Rows processed: 10000
+2026-02-27 14:50:02,406 - INFO - Signal rate: 0.4991
+2026-02-27 14:50:02,406 - INFO - Latency: 29ms
+2026-02-27 14:50:02,406 - INFO - Metrics built: rows_processed=10000, signal_rate=0.4991, latency_ms=29
+2026-02-27 14:50:02,408 - INFO - metrics.json written successfully to: metrics.json
+2026-02-27 14:50:02,408 - INFO - Metrics printed to stdout
+2026-02-27 14:50:02,408 - INFO - Job completed: status=success
